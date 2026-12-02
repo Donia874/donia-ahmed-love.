@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donia ❤️ Ahmed</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: linear-gradient(140deg,#17000c,#610025,#240013);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 25px;
+}
+
+header h1 {
+    color: #ff91bd;
+    font-size: 30px;
+    text-shadow: 0 0 20px #ff176d;
+}
+
+.hero {
+    padding: 65px 15px 45px;
+}
+
+.heart-big {
+    font-size: 65px;
+    animation: beat 1.2s infinite;
+    margin-bottom: 20px;
+}
+
+@keyframes beat {
+    0%,100% {transform: scale(1);}
+    50% {transform: scale(1.2);}
+}
+
+.hero h2 {
+    color: #ff91bd;
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px #ff176d;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 2.2;
+    color: #ffe0eb;
+}
+
+button {
+    background: linear-gradient(45deg,#e90058,#ff80ae);
+    border: none;
+    border-radius: 40px;
+    padding: 17px 35px;
+    color: white;
+    font-size: 19px;
+    margin: 25px 0;
+    cursor: pointer;
+    box-shadow: 0 0 25px #ff176d;
+    transition: .3s;
+}
+
+button:active {
+    transform: scale(.95);
+}
+
+#message {
+    display: none;
+    background: #fff0f5;
+    color: #79002e;
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 30px 20px;
+    border-radius: 25px;
+    font-size: 19px;
+    line-height: 2.3;
+    box-shadow: 0 0 30px #ff8db8;
+}
+
+#message h2 {
+    margin-bottom: 15px;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+.section-title {
+    color: #ff91bd;
+    font-size: 29px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 15px #ff176d;
+}
+
+.story {
+    font-size: 18px;
+    line-height: 2.4;
+    color: #ffe0eb;
+}
+
+.counter {
+    max-width: 600px;
+    margin: 15px auto;
+    padding: 30px 15px;
+    background: rgba(255,255,255,.08);
+    border: 1px solid #ff80ae;
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(255,23,109,.3);
+}
+
+#timer {
+    color: #ffd6e5;
+    font-size: 19px;
+    line-height: 2.5;
+    margin-top: 15px;
+}
+
+.promises {
+    max-width: 550px;
+    margin: auto;
+}
+
+.promise {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,145,189,.4);
+    border-radius: 18px;
+    padding: 20px;
+    margin: 15px auto;
+    color: #ffe0eb;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.final {
+    padding: 45px 15px;
+    color: #ff9fbd;
+    font-size: 25px;
+    line-height: 2.3;
+}
+
+.final span {
+    font-size: 55px;
+    color: #ff176d;
+}
+
+footer {
+    padding: 25px;
+    color: #ff91bd;
+    font-size: 16px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    z-index: -1;
+    pointer-events: none;
+    animation: float 6s linear forwards;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width:600px) {
+    .hero h2 {font-size: 40px;}
+    .hero p {font-size: 16px;}
+    .section-title {font-size: 25px;}
+    #timer {font-size: 16px;}
+    #message {margin: 20px 10px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Donia ❤️ Ahmed</h1>
+</header>
+
+<div class="hero">
+
+    <div class="heart-big">❤️</div>
+
+    <h2>أحمد يا حبيبي</h2>
+
+    <p>
+        مستعد تعرف قد إيه بحبك؟
+        <br>
+        عندي ليك رسالة صغيرة من قلبي.
+    </p>
+
+    <button onclick="openMessage()">
+        افتح رسالتي 💌
+    </button>
+
+    <div id="message">
+        <h2>إلى حبيبي أحمد ❤️</h2>
+        <p id="typing"></p>
+    </div>
+
+</div>
+
+<section>
+
+    <h2 class="section-title">حكايتنا ❤️</h2>
+
+    <p class="story">
+        خمس سنين من الحب والانتظار والأحلام.
+        <br>
+        وفي الآخر بقينا لبعض.
+        <br>
+        أنت مش بس جوزي،
+        <br>
+        أنت حبيبي وصاحبي وأماني.
+        <br>
+        وأجمل اختيار اختاره قلبي.
+    </p>
+
+</section>
+
+<section>
+
+    <h2 class="section-title">وعود مني ليك 🌹</h2>
+
+    <div class="promises">
+
+        <div class="promise">
+            ❤️ أوعدك أفضل أحبك وأختارك كل يوم.
+        </div>
+
+        <div class="promise">
+            ❤️ أوعدك أكون جنبك في الحلوة والمرة.
+        </div>
+
+        <div class="promise">
+            ❤️ أوعدك نفضل نبني أحلامنا سوا.
+        </div>
+
+        <div class="promise">
+            ❤️ وأدعي ربنا يجمعنا دايمًا على خير.
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="counter">
+
+        <h2 class="section-title">من يوم فرحنا 💍</h2>
+
+        <p>10 مايو 2026</p>
+
+        <div id="timer"></div>
+
+    </div>
+
+</section>
+
+<div class="final">
+
+    بحبك يا أحمد ❤️
+
+    <br>
+
+    أنت أجمل أقداري.
+
+    <br>
+
+    دنيا وأحمد.. حكاية عمر.
+
+    <br>
+
+    <span>∞</span>
+
+</div>
+
+<footer>
+    Made with love by Donia ❤️
+</footer>
+
+<script>
+
+const loveMessage =
+"أحمد.. أنت سعادتي وطمأنينتي، وقلبي كله. معاك أحلى لحظات عمري، وأجمل أحلامي بقت حقيقة. بحبك من كل قلبي، دلوقتي وبكرة وكل يوم. أنت مش بس جوزي، أنت حبيبي وصاحبي وأماني. ربنا يخليك ليا ونفضل سند لبعض طول العمر. ❤️";
+
+let started = false;
+
+function openMessage() {
+
+    const box = document.getElementById("message");
+
+    box.style.display = "block";
+
+    if(started) return;
+
+    started = true;
+
+    let i = 0;
+
+    const text = document.getElementById("typing");
+
+    function type() {
+
+        if(i < loveMessage.length) {
+
+            text.innerHTML += loveMessage.charAt(i);
+
+            i++;
+
+            setTimeout(type,65);
+
+        }
+
+    }
+
+    type();
+
+    box.scrollIntoView({
+        behavior:"smooth",
+        block:"center"
+    });
+
+}
+
+function updateTimer() {
+
+    const wedding = new Date(2026,4,10);
+
+    const now = new Date();
+
+    const diff = now - wedding;
+
+    if(diff < 0) {
+
+        document.getElementById("timer").innerHTML =
+        "أجمل يوم في انتظارنا ❤️";
+
+        return;
+    }
+
+    const days = Math.floor(diff / 86400000);
+
+    const hours = Math.floor(
+        (diff % 86400000) / 3600000
+    );
+
+    const minutes = Math.floor(
+        (diff % 3600000) / 60000
+    );
+
+    const seconds = Math.floor(
+        (diff % 60000) / 1000
+    );
+
+    document.getElementById("timer").innerHTML =
+    days + " يوم ❤️ " +
+    hours + " ساعة ❤️ " +
+    minutes + " دقيقة ❤️ " +
+    seconds + " ثانية";
+
+}
+
+setInterval(updateTimer,1000);
+
+updateTimer();
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random()*100+"vw";
+
+    heart.style.fontSize =
+    (15+Math.random()*25)+"px";
+
+    heart.style.animationDuration =
+    (4+Math.random()*4)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },8000);
+
+}
+
+setInterval(createHeart,500);
+
+</script>
+
+</body>
+</html>
+
+
+
+
